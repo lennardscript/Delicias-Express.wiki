@@ -32,4 +32,4 @@ Puede esperar que se instale las dependencias. Al finalizar puede levantar el pr
 npm run dev
 ```
 
-Una vez ejecutado el comando, en su consola le va aparecer la ruta en que lo esta levantando que es `localhost:3000`, puede presionar la ruta que aparece en su terminal con CTRL + clic izquierdo, automáticamente se le va abrir su navegador y le mostrara la vista de Iniciar Sesión.
+Una vez ejecutado el comando, en su consola le va aparecer la ruta en que lo esta levantando que es [http://localhost:3000](http://localhost:3000), puede presionar la ruta que aparece en su terminal con CTRL + clic izquierdo, automáticamente se le va abrir su navegador y le mostrara la vista de Iniciar Sesión.
